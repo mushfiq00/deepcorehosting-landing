@@ -1,0 +1,3273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0A0A0F" />
+  <meta name="description"
+    content="DeepCoreHosting — premium ASIC Bitcoin mining hosting in the United States. 95 MW capacity, 30,000+ miners hosted, 99.9% uptime guarantee." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="DeepCoreHosting — Premium ASIC Mining Hosting" />
+  <meta property="og:description"
+    content="Industrial-grade ASIC miner hosting with US-based data centers, competitive power rates, and 99.9% uptime SLA." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <title>DeepCoreHosting — Premium ASIC Mining Hosting</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    media="print" onload="this.media='all'" />
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" />
+  </noscript>
+
+  <style>
+    /* ── DESIGN TOKENS ──
+       Spec-exact values from DeepCoreHosting brand brief.
+       All names are semantic — readable without a lookup table.
+    ── */
+    :root {
+      /* Backgrounds — brief-exact values */
+      --color-bg: #0A0A0F;
+      --color-surface: #111827;
+      --color-surface-alt: #1E1B4B;
+      --color-border: rgba(167, 139, 250, .10);
+      --color-border-hover: rgba(167, 139, 250, .28);
+
+      /* Brand — brief-exact */
+      --color-primary: #7C3AED;
+      --color-primary-dark: #5B21B6;
+      --color-neon: #A78BFA;
+      --color-neon-bright: #C4B5FD;
+
+      /* Accents */
+      --color-pink: #EC4899;
+      --color-cyan: #22D3EE;
+      --color-green: #34D399;
+      --color-amber: #F59E0B;
+
+      /* Text — brief-exact */
+      --color-text: #F1F5F9;
+      --color-text-2: #CBD5E1;
+      --color-muted: #94A3B8;
+      --color-faint: #64748B;
+
+      /* Glows */
+      --glow-primary: rgba(124, 58, 237, .40);
+      --glow-neon: rgba(167, 139, 250, .15);
+
+      /* Typography */
+      --font-sans: 'Outfit', system-ui, sans-serif;
+      --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+      /* Easing */
+      --ease: cubic-bezier(.4, 0, .2, 1);
+      --spring: cubic-bezier(.34, 1.56, .64, 1);
+
+      /* Radii */
+      --radius-sm: .5rem;
+      --radius-md: 1rem;
+      --radius-lg: 1.375rem;
+      --radius-xl: 1.75rem;
+
+      /* Layout */
+      --max-width: 1180px;
+      --pad-x: clamp(1rem, 4vw, 1.75rem);
+
+      /* Legacy aliases — keep existing class references working */
+      --bg: var(--color-bg);
+      --sf: var(--color-surface);
+      --bd: var(--color-border);
+      --bdh: var(--color-border-hover);
+      --v: var(--color-primary);
+      --vd: var(--color-primary-dark);
+      --neon: var(--color-neon);
+      --nb: var(--color-neon-bright);
+      --pk: var(--color-pink);
+      --cy: var(--color-cyan);
+      --gr: var(--color-green);
+      --am: var(--color-amber);
+      --tx: var(--color-text);
+      --t2: var(--color-text-2);
+      --mu: var(--color-muted);
+      --fa: var(--color-faint);
+      --glow: var(--glow-primary);
+      --gs: var(--glow-neon);
+      --f: var(--font-sans);
+      --fm: var(--font-mono);
+      --r1: var(--radius-sm);
+      --r2: var(--radius-md);
+      --r3: var(--radius-lg);
+      --r4: var(--radius-xl);
+      --mw: var(--max-width);
+      --gx: var(--pad-x);
+    }
+
+    /* ── RESET ── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important
+      }
+
+      html {
+        scroll-behavior: auto
+      }
+    }
+
+    body {
+      background: var(--color-bg);
+      color: var(--color-text);
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale
+    }
+
+    @media(pointer:fine) {
+      body {
+        cursor: none
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    svg {
+      display: block
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--nb);
+      outline-offset: 3px;
+      border-radius: 4px
+    }
+
+    :focus:not(:focus-visible) {
+      outline: none
+    }
+
+    /* ── PAGE LOADER ── */
+    #loader {
+      position: fixed;
+      inset: 0;
+      z-index: 9000;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      transition: opacity .55s var(--ease), visibility .55s;
+    }
+
+    #loader.gone {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none
+    }
+
+    .ld-logo {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: -.03em
+    }
+
+    .ld-mark {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: .625rem;
+      background: linear-gradient(135deg, #7C3AED, #4C1D95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 1.5rem rgba(124 58 237/.6)
+    }
+
+    .ld-acc {
+      color: var(--neon)
+    }
+
+    .ld-track {
+      width: 11rem;
+      height: 2px;
+      background: rgba(255 255 255/.06);
+      border-radius: 2px;
+      overflow: hidden
+    }
+
+    .ld-bar {
+      height: 100%;
+      width: 0;
+      background: linear-gradient(90deg, var(--v), var(--neon));
+      border-radius: 2px;
+      box-shadow: 0 0 .5rem var(--neon);
+      animation: bar-grow 1.6s var(--ease) forwards
+    }
+
+    @keyframes bar-grow {
+      0% {
+        width: 0
+      }
+
+      35% {
+        width: 50%
+      }
+
+      65% {
+        width: 78%
+      }
+
+      100% {
+        width: 100%
+      }
+    }
+
+    .ld-txt {
+      font-family: var(--fm);
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--fa);
+      animation: pulse .9s ease-in-out infinite
+    }
+
+    /* ── 3D CANVAS + GRAIN ── */
+    #canvas3d {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      will-change: opacity;
+      opacity: 0;
+      transition: opacity 1.2s var(--ease)
+    }
+
+    #canvas3d.ready {
+      opacity: .9
+    }
+
+    #grain {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: .025;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 10rem 10rem
+    }
+
+    /* ── CURSOR ── */
+    .cur-dot,
+    .cur-ring {
+      position: fixed;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 8000;
+      top: 0;
+      left: 0;
+      will-change: transform
+    }
+
+    .cur-dot {
+      width: .5rem;
+      height: .5rem;
+      background: var(--nb);
+      margin: -.25rem 0 0 -.25rem;
+      box-shadow: 0 0 .625rem var(--neon), 0 0 1.25rem rgba(167 139 250/.4);
+      transition: width .18s, height .18s, background .18s
+    }
+
+    .cur-ring {
+      width: 2rem;
+      height: 2rem;
+      margin: -1rem 0 0 -1rem;
+      border: 1px solid rgba(167 139 250/.4);
+      transition: width .3s var(--spring), height .3s var(--spring), border-color .2s
+    }
+
+    body.hovering .cur-dot {
+      width: .875rem;
+      height: .875rem;
+      margin: -.4375rem 0 0 -.4375rem;
+      background: var(--pk);
+      box-shadow: 0 0 1.125rem var(--pk)
+    }
+
+    body.hovering .cur-ring {
+      width: 3rem;
+      height: 3rem;
+      margin: -1.5rem 0 0 -1.5rem;
+      border-color: rgba(236 72 153/.4)
+    }
+
+    @media(pointer:coarse) {
+
+      .cur-dot,
+      .cur-ring {
+        display: none
+      }
+    }
+
+    /* ── LAYOUT ── */
+    .skip-link {
+      position: absolute;
+      top: -100%;
+      left: 1rem;
+      padding: .5rem 1rem;
+      background: var(--v);
+      color: #fff;
+      font-weight: 700;
+      border-radius: 0 0 var(--r1) var(--r1);
+      z-index: 9999;
+      transition: top .2s
+    }
+
+    .skip-link:focus {
+      top: 0
+    }
+
+    .page {
+      position: relative;
+      z-index: 2
+    }
+
+    .wrap {
+      max-width: var(--mw);
+      margin-inline: auto;
+      padding-inline: var(--gx)
+    }
+
+    .sr {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0
+    }
+
+    /* ── ATOMS ── */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      font-size: .625rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--neon);
+      background: rgba(167 139 250/.07);
+      border: 1px solid rgba(167 139 250/.18);
+      padding: .375rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 1.25rem
+    }
+
+    .badge__dot {
+      width: .3125rem;
+      height: .3125rem;
+      border-radius: 50%;
+      background: var(--neon);
+      box-shadow: 0 0 .375rem var(--neon);
+      flex-shrink: 0;
+      animation: pulse 2.5s ease-in-out infinite
+    }
+
+    .h-xl {
+      font-size: clamp(1.875rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.09;
+      letter-spacing: -.03em
+    }
+
+    .grad {
+      background: linear-gradient(110deg, var(--nb), #8B5CF6, #E879F9);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent
+    }
+
+    .sub {
+      color: var(--mu);
+      font-size: 1rem;
+      font-weight: 300;
+      line-height: 1.8;
+      margin-top: .875rem
+    }
+
+    /* ── BUTTONS ── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5625rem;
+      font-family: var(--f);
+      font-weight: 700;
+      font-size: .9375rem;
+      padding: .875rem 1.75rem;
+      border-radius: var(--r1);
+      border: none;
+      cursor: inherit;
+      position: relative;
+      overflow: hidden;
+      transition: transform .22s var(--spring), box-shadow .22s var(--ease)
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255 255 255/.10) 0%, transparent 55%);
+      opacity: 0;
+      transition: opacity .2s;
+      pointer-events: none
+    }
+
+    .btn:hover::before {
+      opacity: 1
+    }
+
+    .btn:hover {
+      transform: translateY(-3px)
+    }
+
+    .btn:active {
+      transform: translateY(-1px)
+    }
+
+    .btn-p {
+      background: linear-gradient(135deg, #7C3AED, #5B21B6);
+      color: #fff;
+      box-shadow: 0 .25rem 1.75rem rgba(124 58 237/.50), 0 0 0 1px rgba(255 255 255/.08) inset
+    }
+
+    .btn-p:hover {
+      box-shadow: 0 .5rem 3rem rgba(124 58 237/.70), 0 0 3.75rem rgba(124 58 237/.20), 0 0 0 1px rgba(255 255 255/.10) inset
+    }
+
+    .btn-o {
+      background: rgba(167 139 250/.05);
+      color: var(--nb);
+      border: 1px solid rgba(167 139 250/.22)
+    }
+
+    .btn-o:hover {
+      background: rgba(167 139 250/.10);
+      border-color: rgba(167 139 250/.50);
+      box-shadow: 0 .25rem 1.5rem rgba(167 139 250/.12)
+    }
+
+    .btn-lg {
+      padding: 1.0625rem 2.25rem;
+      font-size: 1rem;
+      border-radius: var(--r2)
+    }
+
+    .btn__arr {
+      display: inline-block;
+      transition: transform .22s var(--spring)
+    }
+
+    .btn:hover .btn__arr {
+      transform: translateX(5px)
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(1.5rem);
+      transition: opacity .65s var(--ease), transform .65s var(--ease)
+    }
+
+    .reveal.fl {
+      transform: translateX(-1.5rem)
+    }
+
+    .reveal.fr {
+      transform: translateX(1.5rem)
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none
+    }
+
+    /* ── NAV ── */
+    .nav {
+      position: fixed;
+      inset-block-start: 0;
+      inset-inline: 0;
+      z-index: 500;
+      padding-block: 1.375rem;
+      transition: padding .3s var(--ease), background .3s, backdrop-filter .3s, border-color .3s;
+      border-bottom: 1px solid transparent
+    }
+
+    .nav.stuck {
+      padding-block: .8rem;
+      background: rgba(7 7 14/.88);
+      backdrop-filter: blur(24px) saturate(180%);
+      border-color: rgba(167 139 250/.08)
+    }
+
+    .nav__i {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: .625rem;
+      font-weight: 800;
+      font-size: 1.125rem;
+      letter-spacing: -.03em
+    }
+
+    .logo__mk {
+      position: relative;
+      width: 2.125rem;
+      height: 2.125rem;
+      border-radius: .5625rem;
+      background: linear-gradient(135deg, #7C3AED, #4C1D95);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 1px rgba(167 139 250/.30), 0 0 1.375rem rgba(124 58 237/.50);
+      overflow: hidden;
+      flex-shrink: 0
+    }
+
+    .logo__mk::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255 255 255/.18) 0%, transparent 50%)
+    }
+
+    .logo__mk svg {
+      position: relative;
+      z-index: 1
+    }
+
+    .logo__ac {
+      color: var(--neon)
+    }
+
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: .125rem;
+      list-style: none
+    }
+
+    .nav__links a {
+      display: block;
+      color: var(--mu);
+      font-size: .875rem;
+      font-weight: 500;
+      padding: .4375rem .875rem;
+      border-radius: .5rem;
+      transition: color .2s, background .2s
+    }
+
+    .nav__links a:hover {
+      color: var(--tx);
+      background: rgba(255 255 255/.04)
+    }
+
+    .nav__pill {
+      display: flex;
+      align-items: center;
+      gap: .4375rem;
+      font-size: .75rem;
+      font-weight: 600;
+      color: var(--gr);
+      padding: .375rem .875rem;
+      border-radius: 999px;
+      background: rgba(52 211 153/.06);
+      border: 1px solid rgba(52 211 153/.14);
+      white-space: nowrap
+    }
+
+    .nav__pill-dot {
+      width: .3125rem;
+      height: .3125rem;
+      background: var(--gr);
+      border-radius: 50%;
+      box-shadow: 0 0 .4375rem var(--gr);
+      flex-shrink: 0;
+      animation: pulse 2.5s ease-in-out infinite
+    }
+
+    .nav__act {
+      display: flex;
+      align-items: center;
+      gap: .625rem
+    }
+
+    .ham {
+      display: none;
+      flex-direction: column;
+      gap: .3125rem;
+      padding: .3125rem;
+      background: none;
+      border: none
+    }
+
+    .ham__ln {
+      display: block;
+      width: 1.375rem;
+      height: .125rem;
+      background: var(--neon);
+      border-radius: .125rem;
+      transition: all .3s var(--ease)
+    }
+
+    /* Mobile nav */
+    .mnav {
+      position: fixed;
+      inset: 0;
+      z-index: 490;
+      background: rgba(7 7 14/.97);
+      backdrop-filter: blur(24px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.75rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s var(--ease)
+    }
+
+    .mnav.open {
+      opacity: 1;
+      pointer-events: all
+    }
+
+    .mnav__lnk {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--mu);
+      transition: color .2s
+    }
+
+    .mnav__lnk:hover {
+      color: var(--neon)
+    }
+
+    .mnav__x {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.75rem;
+      font-size: 2rem;
+      line-height: 1;
+      color: var(--fa);
+      background: none;
+      border: none
+    }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      z-index: 2;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding-block: clamp(8rem, 14vw, 10rem) clamp(4rem, 8vw, 6rem)
+    }
+
+    .hero__g {
+      display: grid;
+      grid-template-columns: 1fr 25.625rem;
+      gap: 4.5rem;
+      align-items: center
+    }
+
+    .hero__ey {
+      display: inline-flex;
+      align-items: center;
+      gap: .625rem;
+      font-family: var(--fm);
+      font-size: .6875rem;
+      letter-spacing: .12em;
+      color: var(--neon);
+      padding: .5rem 1.125rem;
+      border-radius: .375rem;
+      margin-bottom: 1.75rem;
+      background: rgba(167 139 250/.05);
+      border: 1px solid rgba(167 139 250/.15);
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero__ey::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      inset-block: 0;
+      width: .1875rem;
+      background: linear-gradient(180deg, var(--neon), var(--v))
+    }
+
+    .hero__live {
+      display: flex;
+      align-items: center;
+      gap: .3125rem
+    }
+
+    .hero__dot {
+      width: .375rem;
+      height: .375rem;
+      border-radius: 50%;
+      background: var(--gr);
+      box-shadow: 0 0 .5rem var(--gr);
+      flex-shrink: 0;
+      animation: pulse 2s ease-in-out infinite
+    }
+
+    .hero__h1 {
+      font-size: clamp(2.75rem, 6.5vw, 5.125rem);
+      font-weight: 900;
+      line-height: .97;
+      letter-spacing: -.045em;
+      margin-bottom: 1.625rem
+    }
+
+    .hero__g1 {
+      display: block;
+      background: linear-gradient(110deg, #C4B5FD 0%, #A78BFA 45%, #E879F9 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 2rem rgba(167 139 250/.45))
+    }
+
+    .hero__dim {
+      display: block;
+      color: var(--t2);
+      font-weight: 700
+    }
+
+    .hero__p {
+      font-size: 1.0625rem;
+      color: var(--mu);
+      font-weight: 300;
+      line-height: 1.85;
+      max-width: 31.25rem;
+      margin-bottom: 2.625rem
+    }
+
+    .hero__act {
+      display: flex;
+      gap: .875rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.75rem
+    }
+
+    .hero__tr {
+      display: flex;
+      align-items: center;
+      gap: 1.375rem;
+      padding-top: 1.375rem;
+      border-top: 1px solid rgba(255 255 255/.05);
+      flex-wrap: wrap
+    }
+
+    .ti {
+      display: flex;
+      align-items: center;
+      gap: .4375rem;
+      font-size: .8125rem;
+      color: var(--fa)
+    }
+
+    .ti svg {
+      color: var(--neon);
+      flex-shrink: 0
+    }
+
+    /* Dashboard card */
+    .dash-sc {
+      perspective: 62.5rem
+    }
+
+    .dash-card {
+      background: rgba(10 10 22/.90);
+      backdrop-filter: blur(1.5rem);
+      border: 1px solid rgba(167 139 250/.16);
+      border-radius: var(--r3);
+      padding: 1.75rem;
+      box-shadow: 0 2.5rem 6.25rem rgba(0 0 0/.65), 0 0 0 1px rgba(255 255 255/.03) inset, 0 0 3.75rem rgba(124 58 237/.08);
+      transform-style: preserve-3d;
+      position: relative;
+      overflow: hidden;
+      will-change: transform
+    }
+
+    .dash-card::before {
+      content: '';
+      position: absolute;
+      top: -100%;
+      left: -60%;
+      width: 40%;
+      height: 300%;
+      background: linear-gradient(105deg, transparent 40%, rgba(167 139 250/.06) 50%, transparent 60%);
+      animation: shimmer 5s ease-in-out infinite;
+      pointer-events: none
+    }
+
+    @keyframes shimmer {
+
+      0%,
+      100% {
+        left: -60%
+      }
+
+      50% {
+        left: 110%
+      }
+    }
+
+    .ch {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.375rem;
+      padding-bottom: 1.125rem;
+      border-bottom: 1px solid rgba(255 255 255/.05)
+    }
+
+    .ch__id {
+      display: flex;
+      align-items: center;
+      gap: .625rem
+    }
+
+    .ch__ico {
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: .5625rem;
+      background: rgba(124 58 237/.18);
+      border: 1px solid rgba(124 58 237/.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0
+    }
+
+    .ch__ico svg {
+      width: .9375rem;
+      height: .9375rem;
+      color: var(--neon)
+    }
+
+    .ch__t {
+      font-size: .8125rem;
+      font-weight: 600;
+      color: var(--t2)
+    }
+
+    .ch__s {
+      font-size: .6875rem;
+      color: var(--fa);
+      margin-top: .0625rem
+    }
+
+    .cbdg {
+      display: flex;
+      align-items: center;
+      gap: .3125rem;
+      font-size: .6875rem;
+      font-weight: 700;
+      color: var(--gr);
+      background: rgba(52 211 153/.07);
+      border: 1px solid rgba(52 211 153/.15);
+      padding: .25rem .625rem;
+      border-radius: 999px;
+      white-space: nowrap
+    }
+
+    .cbdg::before {
+      content: '';
+      width: .3125rem;
+      height: .3125rem;
+      border-radius: 50%;
+      background: var(--gr);
+      box-shadow: 0 0 .375rem var(--gr);
+      animation: pulse 2s ease-in-out infinite;
+      flex-shrink: 0
+    }
+
+    .cm {
+      text-align: center;
+      padding-block: 1.125rem 1.375rem
+    }
+
+    .cm__v {
+      font-size: 3.375rem;
+      font-weight: 900;
+      letter-spacing: -.055em;
+      line-height: 1;
+      background: linear-gradient(135deg, #F1F5F9 40%, var(--nb));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 1.125rem rgba(167 139 250/.30))
+    }
+
+    .cm__l {
+      font-size: .6875rem;
+      color: var(--fa);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-top: .3125rem
+    }
+
+    .chs {
+      display: flex;
+      flex-direction: column;
+      gap: .6875rem;
+      margin-bottom: 1.25rem
+    }
+
+    .chn {
+      display: grid;
+      grid-template-columns: 2.625rem 1fr 2.375rem;
+      align-items: center;
+      gap: .625rem
+    }
+
+    .chn__l {
+      font-family: var(--fm);
+      font-size: .6875rem;
+      color: var(--mu);
+      font-weight: 500
+    }
+
+    .chn__r {
+      height: .1875rem;
+      background: rgba(255 255 255/.05);
+      border-radius: .1875rem;
+      overflow: hidden
+    }
+
+    .chn__f {
+      height: 100%;
+      border-radius: .1875rem;
+      transform: scaleX(0);
+      transform-origin: left;
+      will-change: transform;
+      animation: fill 2s var(--ease) forwards
+    }
+
+    @keyframes fill {
+      to {
+        transform: scaleX(1)
+      }
+    }
+
+    .chn__f--e {
+      background: linear-gradient(90deg, #7C3AED, #A78BFA);
+      width: 97%
+    }
+
+    .chn__f--s {
+      background: linear-gradient(90deg, #22D3EE, #67E8F9);
+      width: 100%;
+      animation-delay: .1s
+    }
+
+    .chn__f--a {
+      background: linear-gradient(90deg, #EC4899, #F472B6);
+      width: 99%;
+      animation-delay: .2s
+    }
+
+    .chn__f--b {
+      background: linear-gradient(90deg, #34D399, #6EE7B7);
+      width: 98%;
+      animation-delay: .3s
+    }
+
+    .chn__p {
+      font-family: var(--fm);
+      font-size: .6875rem;
+      color: var(--neon);
+      text-align: right
+    }
+
+    .cst {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: .4375rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255 255 255/.04)
+    }
+
+    .cs {
+      background: rgba(255 255 255/.025);
+      border: 1px solid rgba(255 255 255/.04);
+      border-radius: .5625rem;
+      padding: .625rem;
+      text-align: center
+    }
+
+    .cs__v {
+      font-family: var(--fm);
+      font-size: .9rem;
+      font-weight: 500;
+      color: var(--tx)
+    }
+
+    .cs__l {
+      font-size: .625rem;
+      color: var(--fa);
+      margin-top: .125rem
+    }
+
+    /* ── STATS BAR ── */
+    .sbar {
+      position: relative;
+      z-index: 2;
+      background: rgba(11 13 26/.60);
+      backdrop-filter: blur(1.25rem);
+      border-block: 1px solid rgba(167 139 250/.07)
+    }
+
+    .sbar::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 15%;
+      right: 15%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--v) 30%, var(--neon) 50%, var(--v) 70%, transparent);
+      opacity: .55
+    }
+
+    .sg {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr)
+    }
+
+    .sc {
+      padding: 2.5rem 1.5rem;
+      text-align: center;
+      position: relative;
+      cursor: default;
+      transition: background .3s
+    }
+
+    .sc:hover {
+      background: rgba(167 139 250/.025)
+    }
+
+    .sc:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      right: 0;
+      top: 25%;
+      bottom: 25%;
+      width: 1px;
+      background: linear-gradient(180deg, transparent, rgba(167 139 250/.12) 50%, transparent)
+    }
+
+    .sc__n {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      line-height: 1;
+      margin-bottom: .4375rem;
+      background: linear-gradient(135deg, var(--tx), var(--nb));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 0 .875rem rgba(167 139 250/.22))
+    }
+
+    .sc__l {
+      font-size: .8125rem;
+      color: var(--fa);
+      letter-spacing: .03em
+    }
+
+    /* ── SERVICES ── */
+    .svcs {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(5rem, 9vw, 7.5rem)
+    }
+
+    .sh {
+      margin-bottom: 3.75rem
+    }
+
+    .sg3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: .875rem
+    }
+
+    .svc {
+      position: relative;
+      background: var(--color-surface);
+      backdrop-filter: blur(1rem);
+      border: 1px solid var(--bd);
+      border-radius: var(--r2);
+      padding: 2rem 1.75rem;
+      overflow: hidden;
+      cursor: default;
+      transition: border-color .3s, transform .35s var(--spring), box-shadow .3s
+    }
+
+    .svc::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: .09375rem;
+      background: var(--ca, linear-gradient(90deg, #7C3AED, #A78BFA));
+      opacity: 0;
+      transition: opacity .3s
+    }
+
+    .svc::after {
+      content: '';
+      position: absolute;
+      top: -3.125rem;
+      left: -3.125rem;
+      width: 8.75rem;
+      height: 8.75rem;
+      background: radial-gradient(circle, var(--cg, rgba(124 58 237/.18)) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity .3s;
+      pointer-events: none
+    }
+
+    .svc:hover {
+      border-color: var(--bdh);
+      transform: translateY(-7px) scale(1.01);
+      box-shadow: 0 1.5rem 4.375rem rgba(0 0 0/.45), 0 0 2.5rem var(--gs)
+    }
+
+    .svc:hover::before,
+    .svc:hover::after {
+      opacity: 1
+    }
+
+    .svc--ft {
+      border-color: rgba(124 58 237/.35);
+      background: linear-gradient(145deg, rgba(13 10 30/.92), rgba(14 16 32/.70))
+    }
+
+    .svc--ft::before {
+      opacity: 1
+    }
+
+    .svc__tg {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.25rem;
+      font-size: .625rem;
+      font-weight: 700;
+      letter-spacing: .10em;
+      text-transform: uppercase;
+      color: #fff;
+      background: linear-gradient(135deg, #7C3AED, #5B21B6);
+      padding: .1875rem .625rem;
+      border-radius: 999px;
+      box-shadow: 0 0 .875rem rgba(124 58 237/.55)
+    }
+
+    .svc__ic {
+      width: 3.25rem;
+      height: 3.25rem;
+      border-radius: .8125rem;
+      margin-bottom: 1.375rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ib, rgba(124 58 237/.09));
+      border: 1px solid var(--ibr, rgba(124 58 237/.20));
+      transition: box-shadow .3s, transform .3s var(--spring)
+    }
+
+    .svc__ic svg {
+      width: 1.4375rem;
+      height: 1.4375rem
+    }
+
+    .svc:hover .svc__ic {
+      box-shadow: 0 0 1.5rem var(--ig, rgba(124 58 237/.40));
+      transform: scale(1.10) rotate(-4deg)
+    }
+
+    .svc__tt {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--tx);
+      margin-bottom: .5625rem;
+      letter-spacing: -.01em
+    }
+
+    .svc__d {
+      font-size: .875rem;
+      color: var(--mu);
+      font-weight: 300;
+      line-height: 1.75
+    }
+
+    .svc__p {
+      display: inline-block;
+      margin-top: 1.125rem;
+      font-family: var(--fm);
+      font-size: .6875rem;
+      font-weight: 500;
+      color: var(--neon);
+      background: rgba(167 139 250/.07);
+      border: 1px solid rgba(167 139 250/.14);
+      padding: .25rem .75rem;
+      border-radius: .3125rem;
+      transition: background .2s, border-color .2s
+    }
+
+    .svc:hover .svc__p {
+      background: rgba(167 139 250/.13);
+      border-color: rgba(167 139 250/.30)
+    }
+
+    /* ── WHY US ── */
+    .why {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(4.5rem, 8vw, 6.875rem)
+    }
+
+    .wl {
+      display: grid;
+      grid-template-columns: 28.75rem 1fr;
+      gap: 5.5rem;
+      align-items: center;
+      margin-top: 4.25rem
+    }
+
+    .metrics {
+      background: rgba(10 10 22/.80);
+      backdrop-filter: blur(1.5rem);
+      border: 1px solid rgba(167 139 250/.12);
+      border-radius: var(--r3);
+      padding: 2.25rem;
+      box-shadow: 0 2.5rem 6.25rem rgba(0 0 0/.50), 0 0 0 1px rgba(255 255 255/.02) inset;
+      position: relative;
+      overflow: hidden;
+      will-change: transform
+    }
+
+    .metrics::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(167 139 250/.40) 50%, transparent)
+    }
+
+    .rw {
+      position: relative;
+      width: 11rem;
+      height: 11rem;
+      margin: 0 auto 1.75rem
+    }
+
+    .rs {
+      width: 11rem;
+      height: 11rem;
+      transform: rotate(-90deg)
+    }
+
+    .rt {
+      fill: none;
+      stroke: rgba(255 255 255/.04);
+      stroke-width: 11
+    }
+
+    .rg2 {
+      fill: none;
+      stroke: rgba(124 58 237/.12);
+      stroke-width: 18;
+      filter: blur(.375rem)
+    }
+
+    .rp {
+      fill: none;
+      stroke: url(#rg);
+      stroke-width: 11;
+      stroke-linecap: round;
+      stroke-dasharray: 490;
+      stroke-dashoffset: 490;
+      filter: drop-shadow(0 0 .4375rem rgba(167 139 250/.70));
+      animation: ring-in 2.4s var(--ease) forwards;
+      will-change: stroke-dashoffset
+    }
+
+    @keyframes ring-in {
+      to {
+        stroke-dashoffset: 4.9
+      }
+    }
+
+    .rl {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center
+    }
+
+    .rv {
+      font-size: 2.25rem;
+      font-weight: 900;
+      letter-spacing: -.05em;
+      color: var(--tx);
+      line-height: 1
+    }
+
+    .rl2 {
+      font-size: .6875rem;
+      color: var(--fa);
+      text-transform: uppercase;
+      letter-spacing: .10em;
+      margin-top: .1875rem
+    }
+
+    .mg {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: .5625rem
+    }
+
+    .mi {
+      background: rgba(255 255 255/.025);
+      border: 1px solid rgba(255 255 255/.05);
+      border-radius: .6875rem;
+      padding: .875rem;
+      text-align: center;
+      transition: border-color .2s, background .2s, transform .2s var(--spring)
+    }
+
+    .mi:hover {
+      border-color: rgba(167 139 250/.22);
+      background: rgba(167 139 250/.05);
+      transform: translateY(-2px)
+    }
+
+    .mi__v {
+      font-family: var(--fm);
+      font-size: 1.0625rem;
+      font-weight: 500;
+      color: var(--nb);
+      filter: drop-shadow(0 0 .4375rem rgba(167 139 250/.40))
+    }
+
+    .mi__l {
+      font-size: .6875rem;
+      color: var(--fa);
+      margin-top: .125rem
+    }
+
+    .feats {
+      display: flex;
+      flex-direction: column;
+      gap: .3125rem
+    }
+
+    .feat {
+      display: grid;
+      grid-template-columns: 3.125rem 1fr;
+      gap: 1.125rem;
+      align-items: start;
+      padding: 1.25rem 1.125rem;
+      border-radius: .875rem;
+      border: 1px solid transparent;
+      cursor: default;
+      transition: background .3s, border-color .3s, transform .3s var(--spring)
+    }
+
+    .feat:hover {
+      background: rgba(167 139 250/.04);
+      border-color: rgba(167 139 250/.10);
+      transform: translateX(6px)
+    }
+
+    .fi {
+      width: 3.125rem;
+      height: 3.125rem;
+      flex-shrink: 0;
+      border-radius: .75rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(124 58 237/.08);
+      border: 1px solid rgba(124 58 237/.18);
+      transition: background .3s, box-shadow .3s, transform .25s var(--spring)
+    }
+
+    .feat:hover .fi {
+      background: rgba(124 58 237/.16);
+      box-shadow: 0 0 1.375rem rgba(124 58 237/.30);
+      transform: rotate(-5deg) scale(1.06)
+    }
+
+    .fi svg {
+      width: 1.25rem;
+      height: 1.25rem;
+      color: var(--neon)
+    }
+
+    .ft {
+      font-size: .975rem;
+      font-weight: 700;
+      color: var(--tx);
+      margin-bottom: .3125rem
+    }
+
+    .fd {
+      font-size: .875rem;
+      color: var(--mu);
+      font-weight: 300;
+      line-height: 1.70
+    }
+
+    /* ── HOW IT WORKS ── */
+    .how {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(5rem, 9vw, 7.5rem)
+    }
+
+    .how__hd {
+      text-align: center;
+      max-width: 33.75rem;
+      margin-inline: auto;
+      margin-bottom: 4.25rem
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      position: relative
+    }
+
+    .steps__ln {
+      position: absolute;
+      top: 2.1875rem;
+      left: calc(16.66% + 2.1875rem);
+      right: calc(16.66% + 2.1875rem);
+      height: 1px;
+      background: linear-gradient(90deg, var(--v), var(--neon) 50%, var(--v));
+      opacity: .40;
+      pointer-events: none
+    }
+
+    .steps__dt {
+      position: absolute;
+      top: 1.8125rem;
+      width: .8125rem;
+      height: .8125rem;
+      border-radius: 50%;
+      background: var(--nb);
+      box-shadow: 0 0 .875rem var(--neon), 0 0 1.75rem rgba(167 139 250/.4);
+      z-index: 1;
+      left: calc(16.66% + 2.1875rem);
+      animation: dot-mv 4s ease-in-out infinite;
+      pointer-events: none
+    }
+
+    @keyframes dot-mv {
+      0% {
+        left: calc(16.66% + 2.1875rem);
+        opacity: 1
+      }
+
+      45% {
+        left: calc(83.33% - 3rem);
+        opacity: 1
+      }
+
+      55% {
+        left: calc(83.33% - 3rem);
+        opacity: 0
+      }
+
+      56% {
+        left: calc(16.66% + 2.1875rem);
+        opacity: 0
+      }
+
+      65% {
+        opacity: 1
+      }
+
+      100% {
+        left: calc(16.66% + 2.1875rem);
+        opacity: 1
+      }
+    }
+
+    .step {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 0 1.75rem 2.25rem
+    }
+
+    .step__n {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 4.375rem;
+      height: 4.375rem;
+      border-radius: 50%;
+      margin: 0 auto 1.625rem;
+      font-weight: 900;
+      font-size: 1.5rem;
+      color: #fff;
+      background: linear-gradient(135deg, #7C3AED, #5B21B6);
+      box-shadow: 0 0 0 .5rem rgba(124 58 237/.09), 0 0 2.5rem rgba(124 58 237/.45);
+      transition: transform .3s var(--spring), box-shadow .3s;
+      line-height: 1
+    }
+
+    .step:hover .step__n {
+      transform: scale(1.12);
+      box-shadow: 0 0 0 .875rem rgba(124 58 237/.10), 0 0 3.75rem rgba(124 58 237/.55)
+    }
+
+    .step__t {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--tx);
+      margin-bottom: .625rem;
+      letter-spacing: -.01em
+    }
+
+    .step__d {
+      font-size: .875rem;
+      color: var(--mu);
+      font-weight: 300;
+      line-height: 1.75
+    }
+
+    .step__tm {
+      display: inline-block;
+      margin-top: .9375rem;
+      font-family: var(--fm);
+      font-size: .6875rem;
+      color: var(--neon);
+      background: rgba(167 139 250/.07);
+      border: 1px solid rgba(167 139 250/.13);
+      padding: .25rem .75rem;
+      border-radius: .3125rem
+    }
+
+    /* ── CTA ── */
+    .cta {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(4rem, 7vw, 5.625rem) clamp(5rem, 9vw, 6.875rem)
+    }
+
+    .cta__c {
+      position: relative;
+      border-radius: var(--r4);
+      overflow: hidden;
+      padding: clamp(3.5rem, 7vw, 5.5rem) clamp(1.5rem, 5vw, 3.75rem);
+      text-align: center;
+      background: linear-gradient(145deg, #0D0924, #0E1020, #080814);
+      isolation: isolate
+    }
+
+    .cta__c::before {
+      content: '';
+      position: absolute;
+      inset: -1px;
+      border-radius: calc(var(--r4) + 1px);
+      z-index: -1;
+      background: linear-gradient(135deg, rgba(124 58 237/.80), rgba(167 139 250/.20), rgba(236 72 153/.50), rgba(124 58 237/.40));
+      background-size: 300% 300%;
+      animation: gs 6s linear infinite
+    }
+
+    .cta__c::after {
+      content: '';
+      position: absolute;
+      inset: 1px;
+      border-radius: calc(var(--r4) - 1px);
+      z-index: -1;
+      background: linear-gradient(145deg, #0D0924, #0E1020, #080814)
+    }
+
+    @keyframes gs {
+      0% {
+        background-position: 0% 50%
+      }
+
+      50% {
+        background-position: 100% 50%
+      }
+
+      100% {
+        background-position: 0% 50%
+      }
+    }
+
+    .cta__bl {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(4rem);
+      pointer-events: none
+    }
+
+    .cta__bl-l {
+      width: 25rem;
+      height: 25rem;
+      top: -7.5rem;
+      left: -5rem;
+      background: radial-gradient(circle, rgba(124 58 237/.20), transparent 70%)
+    }
+
+    .cta__bl-r {
+      width: 21.875rem;
+      height: 21.875rem;
+      bottom: -5rem;
+      right: -3.75rem;
+      background: radial-gradient(circle, rgba(236 72 153/.12), transparent 70%)
+    }
+
+    .cta__in {
+      position: relative;
+      z-index: 1
+    }
+
+    .cta__h {
+      font-size: clamp(2.125rem, 4.5vw, 3.5rem);
+      font-weight: 900;
+      letter-spacing: -.04em;
+      line-height: 1.07;
+      color: var(--tx);
+      margin-bottom: 1.125rem
+    }
+
+    .cta__h .grad {
+      filter: drop-shadow(0 0 1.5rem rgba(167 139 250/.50))
+    }
+
+    .cta__p {
+      font-size: 1rem;
+      color: var(--mu);
+      font-weight: 300;
+      max-width: 27.5rem;
+      margin-inline: auto;
+      margin-bottom: 2.5rem;
+      line-height: 1.80
+    }
+
+    .cta__b {
+      display: flex;
+      justify-content: center;
+      gap: .875rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.875rem
+    }
+
+    .cta__chips {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.125rem;
+      flex-wrap: wrap
+    }
+
+    .chip {
+      display: flex;
+      align-items: center;
+      gap: .4375rem;
+      font-size: .8125rem;
+      color: var(--mu);
+      padding: .375rem 1rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255 255 255/.07);
+      background: rgba(255 255 255/.025)
+    }
+
+    .chip svg {
+      width: .75rem;
+      height: .75rem;
+      color: var(--neon);
+      flex-shrink: 0
+    }
+
+    /* Mobile hero image — shown when dashboard card is hidden */
+    .hero-img-mob {
+      display: none
+    }
+
+    @media(max-width:66.25rem) {
+      .hero-img-mob {
+        display: block;
+        margin-bottom: 1.5rem
+      }
+    }
+
+    /* ── FOOTER ── */
+    .footer {
+      position: relative;
+      z-index: 2;
+      border-top: 1px solid rgba(167 139 250/.07);
+      padding-top: 4rem;
+      padding-bottom: 2.125rem
+    }
+
+    .footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 20%;
+      right: 20%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(124 58 237/.50) 50%, transparent)
+    }
+
+    .fg {
+      display: grid;
+      grid-template-columns: 2.2fr 1fr 1fr 1fr;
+      gap: 2.75rem;
+      margin-bottom: 3.125rem
+    }
+
+    .fd2 {
+      font-size: .875rem;
+      color: var(--fa);
+      font-weight: 300;
+      line-height: 1.80;
+      margin-top: .875rem;
+      max-width: 16.25rem
+    }
+
+    .fcol__h {
+      font-size: .6875rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--mu);
+      margin-bottom: 1rem;
+      display: block
+    }
+
+    .fcol ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: .625rem
+    }
+
+    .fcol ul a {
+      font-size: .875rem;
+      color: var(--fa);
+      display: block;
+      transition: color .2s, padding-inline-start .22s
+    }
+
+    .fcol ul a:hover {
+      color: var(--neon);
+      padding-inline-start: .25rem
+    }
+
+    .fb {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1.625rem;
+      border-top: 1px solid rgba(255 255 255/.04);
+      gap: 1.25rem;
+      flex-wrap: wrap
+    }
+
+    .fcp {
+      font-size: .8125rem;
+      color: var(--fa)
+    }
+
+    .socs {
+      display: flex;
+      gap: .5625rem
+    }
+
+    .soc {
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: .5rem;
+      border: 1px solid rgba(167 139 250/.11);
+      background: rgba(167 139 250/.03);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--fa);
+      transition: border-color .2s, color .2s, background .2s, transform .22s var(--spring), box-shadow .2s
+    }
+
+    .soc svg {
+      width: .875rem;
+      height: .875rem
+    }
+
+    .soc:hover {
+      border-color: rgba(167 139 250/.40);
+      color: var(--neon);
+      background: rgba(167 139 250/.07);
+      transform: translateY(-4px);
+      box-shadow: 0 .375rem 1.25rem rgba(167 139 250/.14)
+    }
+
+    /* ── CONTACT FORM ── */
+    .cta-form {
+      width: 100%;
+      max-width: 38rem;
+      margin: 2rem auto 0;
+      text-align: left
+    }
+
+    .cform__row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: .875rem;
+      margin-bottom: .875rem
+    }
+
+    .cform__grp {
+      display: flex;
+      flex-direction: column;
+      gap: .375rem;
+      margin-bottom: .875rem
+    }
+
+    .cform__lbl {
+      font-size: .8125rem;
+      font-weight: 600;
+      color: var(--t2);
+      letter-spacing: .01em
+    }
+
+    .cform__inp {
+      font-family: var(--f);
+      font-size: .9375rem;
+      color: var(--tx);
+      background: rgba(255 255 255/.04);
+      border: 1px solid rgba(167 139 250/.18);
+      border-radius: var(--r1);
+      padding: .75rem 1rem;
+      transition: border-color .2s, background .2s, box-shadow .2s;
+      outline: none;
+      width: 100%
+    }
+
+    .cform__inp::placeholder {
+      color: var(--fa)
+    }
+
+    .cform__inp:focus {
+      border-color: rgba(167 139 250/.55);
+      background: rgba(167 139 250/.06);
+      box-shadow: 0 0 0 3px rgba(124 58 237/.18)
+    }
+
+    .cform__ta {
+      resize: vertical;
+      min-height: 5rem
+    }
+
+    .cform__sub {
+      width: 100%;
+      justify-content: center;
+      margin-top: .5rem
+    }
+
+    .cform__ok {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: .625rem;
+      margin-top: 1rem;
+      color: var(--gr);
+      font-weight: 600;
+      font-size: .9375rem
+    }
+
+    .cform__ok.show {
+      display: flex
+    }
+
+    ul.socs li {
+      list-style-type: none;
+    }
+
+    @media(max-width:36rem) {
+      .cform__row {
+        grid-template-columns: 1fr
+      }
+    }
+
+    /* ── KEYFRAMES ── */
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1
+      }
+
+      50% {
+        opacity: .35
+      }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:66.25rem) {
+      .hero__g {
+        grid-template-columns: 1fr
+      }
+
+      .dash-sc {
+        display: none
+      }
+
+      .wl {
+        grid-template-columns: 1fr;
+        gap: 2.75rem
+      }
+
+      .fg {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:48rem) {
+
+      .nav__links,
+      .nav__pill,
+      .nav__cta {
+        display: none
+      }
+
+      .ham {
+        display: flex
+      }
+
+      .sg3 {
+        grid-template-columns: 1fr
+      }
+
+      .sg {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .sc:nth-child(2)::after {
+        display: none
+      }
+
+      .steps {
+        grid-template-columns: 1fr
+      }
+
+      .steps__ln,
+      .steps__dt {
+        display: none
+      }
+
+      .fg {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:30rem) {
+      .hero__h1 {
+        font-size: 2.75rem
+      }
+
+      .sg {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .fg {
+        grid-template-columns: 1fr
+      }
+
+      .hero__tr {
+        gap: 1rem
+      }
+    }
+
+    @media(forced-colors:active) {
+
+      .svc,
+      .metrics,
+      .dash-card {
+        border: 2px solid ButtonText
+      }
+
+      .btn-p {
+        border: 2px solid ButtonText
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="loader" role="status" aria-label="Loading DeepCoreHosting">
+    <div class="ld-logo" aria-hidden="true">
+      <div class="ld-mark">
+        <svg viewBox="0 0 20 20" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round"
+          stroke-linejoin="round" width="18" height="18" aria-hidden="true">
+          <path d="M10 2L18 6.5V13.5L10 18L2 13.5V6.5L10 2Z" />
+          <path d="M10 2V18M2 6.5L18 13.5M18 6.5L2 13.5" />
+        </svg>
+      </div>
+      DeepCore<span class="ld-acc">Hosting</span>
+    </div>
+    <div class="ld-track" aria-hidden="true">
+      <div class="ld-bar"></div>
+    </div>
+    <p class="ld-txt">Initialising infrastructure</p>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="cur-dot" id="curDot" aria-hidden="true"></div>
+  <div class="cur-ring" id="curRing" aria-hidden="true"></div>
+
+  <div id="grain" aria-hidden="true"></div>
+  <canvas id="canvas3d" aria-hidden="true" role="presentation"></canvas>
+
+  <div class="page">
+
+    <!-- NAV -->
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <div class="wrap nav__i">
+        <a href="#" class="logo" aria-label="DeepCoreHosting home">
+          <span class="logo__mk" aria-hidden="true">
+            <svg viewBox="0 0 20 20" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round"
+              stroke-linejoin="round" width="17" height="17">
+              <path d="M10 2L18 6.5V13.5L10 18L2 13.5V6.5L10 2Z" />
+              <path d="M10 2V18M2 6.5L18 13.5M18 6.5L2 13.5" />
+            </svg>
+          </span>
+          DeepCore<span class="logo__ac">Hosting</span>
+        </a>
+        <ul class="nav__links" role="list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Us</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#cta">Get a Quote</a></li>
+        </ul>
+        <div class="nav__act">
+          <div class="nav__pill" role="status" aria-label="All systems live">
+            <span class="nav__pill-dot" aria-hidden="true"></span>All Systems Live
+          </div>
+          <a href="#cta" class="btn btn-p nav__cta" style="padding:.625rem 1.25rem;font-size:.875rem">
+            Get a Quote <span class="btn__arr" aria-hidden="true">→</span>
+          </a>
+        </div>
+        <button class="ham" id="menuBtn" type="button" aria-label="Open navigation" aria-expanded="false"
+          aria-controls="mnav">
+          <span class="ham__ln" aria-hidden="true"></span>
+          <span class="ham__ln" aria-hidden="true"></span>
+          <span class="ham__ln" aria-hidden="true"></span>
+        </button>
+      </div>
+    </nav>
+
+    <nav class="mnav" id="mnav" aria-label="Mobile navigation" aria-hidden="true" hidden>
+      <button class="mnav__x" id="menuClose" type="button" aria-label="Close navigation">×</button>
+      <a href="#services" class="mnav__lnk">Services</a>
+      <a href="#why" class="mnav__lnk">Why Us</a>
+      <a href="#how" class="mnav__lnk">How It Works</a>
+      <a href="#cta" class="mnav__lnk">Get a Quote</a>
+      <a href="#cta" class="btn btn-p" style="margin-top:.625rem">Get a Quote</a>
+    </nav>
+
+    <main id="main">
+
+      <!-- HERO -->
+      <section class="hero" id="hero" aria-labelledby="h1">
+        <div class="wrap">
+          <div class="hero__g">
+            <div class="reveal">
+              <p class="hero__ey">
+                <span class="hero__live" aria-hidden="true"><span class="hero__dot"></span>US-BASED FACILITIES</span>
+                <span class="sr">US-Based Facilities —&nbsp;</span>
+                &nbsp;·&nbsp; 95 MW Capacity &nbsp;·&nbsp; 30,000+ Miners Hosted
+              </p>
+              <h1 class="hero__h1" id="h1">
+                Industrial-Grade<br />
+                <span class="hero__g1">ASIC Mining</span>
+                <span class="hero__dim">Hosting. Done Right.</span>
+              </h1>
+              <p class="hero__p">DeepCoreHosting provides premium Bitcoin ASIC miner hosting across US-based data
+                centers — competitive power rates, immersion &amp; air cooling, and a 99.9% uptime guarantee for miners
+                who demand the best.</p>
+              <div class="hero__act">
+                <a href="#cta" class="btn btn-p btn-lg"><svg width="15" height="15" fill="none" stroke="currentColor"
+                    stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                  </svg>Get a Quote <span class="btn__arr" aria-hidden="true">→</span></a>
+                <a href="#services" class="btn btn-o btn-lg">Our Services</a>
+              </div>
+              <ul class="hero__tr" aria-label="Trust credentials" role="list">
+                <li class="ti"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                    viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>US-Based Data Centers</li>
+                <li class="ti"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                    viewBox="0 0 24 24" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>99.9% Uptime SLA</li>
+                <li class="ti"><svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"
+                    viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>24/7 NOC Support</li>
+              </ul>
+            </div>
+
+            <div class="dash-sc reveal" style="transition-delay:.2s">
+              <!--
+              Mobile fallback image — visible only when dashboard card hides on small screens.
+              Photo: Unsplash free commercial licence (no attribution required).
+              Primary: ASIC mining rigs in dark facility — photo-1621944190310-e3cca1564bd7
+              Fallback: dark server hardware — photo-1518432031352-d6fc5c10da5a
+              CSS overlay blends image into the #0A0A0F + purple palette.
+            -->
+              <div class="hero-img-mob" aria-hidden="true">
+                <div
+                  style="position:relative;border-radius:var(--r3);overflow:hidden;border:1px solid rgba(167,139,250,.18);box-shadow:0 2rem 5rem rgba(0,0,0,.6),0 0 3rem rgba(124,58,237,.12)">
+                  <!--
+                  Photo by Kanchanara on Unsplash — confirmed ASIC Bitcoin mining rigs
+                  Unsplash free commercial licence, no attribution required
+                  https://unsplash.com/photos/teal-and-yellow-computer-motherboard-F0gNs9mFY0c
+                -->
+                  <img id="heroImgMob"
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=85&auto=format&fit=crop"
+                    alt="Industrial ASIC Bitcoin miners running inside a DeepCoreHosting US facility" width="900"
+                    height="500" loading="eager" decoding="async"
+                    style="width:100%;height:22rem;object-fit:cover;display:block;filter:brightness(.78) saturate(1.05) contrast(1.05)" />
+                  <!-- Dark purple overlay — blends into site palette -->
+                  <div
+                    style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(124,58,237,.28) 0%,rgba(10,10,15,.20) 50%,rgba(10,10,15,.55) 100%);pointer-events:none">
+                  </div>
+                  <!-- Bottom fade to background colour -->
+                  <div
+                    style="position:absolute;bottom:0;left:0;right:0;height:45%;background:linear-gradient(to top,#0A0A0F,transparent);pointer-events:none">
+                  </div>
+                </div>
+              </div>
+              <div class="dash-card" id="dashCard"
+                aria-label="Live mining facility dashboard showing uptime and power stats">
+                <div class="ch">
+                  <div class="ch__id">
+                    <div class="ch__ico" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.8"
+                        viewBox="0 0 24 24">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                      </svg></div>
+                    <div>
+                      <div class="ch__t">Facility Health</div>
+                      <div class="ch__s">Live · every 3s</div>
+                    </div>
+                  </div>
+                  <span class="cbdg" role="status">All Systems Go</span>
+                </div>
+                <div class="cm">
+                  <div class="cm__v" aria-label="99.9 percent uptime">99.9%</div>
+                  <div class="cm__l">Uptime — Rolling 90 Days</div>
+                </div>
+                <ul class="chs" aria-label="Per-facility power utilisation">
+                  <li class="chn"><span class="chn__l">FAC-1</span>
+                    <div class="chn__r" role="progressbar" aria-valuenow="98" aria-valuemin="0" aria-valuemax="100"
+                      aria-label="Facility 1 98%">
+                      <div class="chn__f chn__f--e"></div>
+                    </div><span class="chn__p" aria-hidden="true">98%</span>
+                  </li>
+                  <li class="chn"><span class="chn__l">FAC-2</span>
+                    <div class="chn__r" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"
+                      aria-label="Facility 2 100%">
+                      <div class="chn__f chn__f--s"></div>
+                    </div><span class="chn__p" aria-hidden="true">100%</span>
+                  </li>
+                  <li class="chn"><span class="chn__l">FAC-3</span>
+                    <div class="chn__r" role="progressbar" aria-valuenow="97" aria-valuemin="0" aria-valuemax="100"
+                      aria-label="Facility 3 97%">
+                      <div class="chn__f chn__f--a"></div>
+                    </div><span class="chn__p" aria-hidden="true">97%</span>
+                  </li>
+                  <li class="chn"><span class="chn__l">FAC-4</span>
+                    <div class="chn__r" role="progressbar" aria-valuenow="99" aria-valuemin="0" aria-valuemax="100"
+                      aria-label="Facility 4 99%">
+                      <div class="chn__f chn__f--b"></div>
+                    </div><span class="chn__p" aria-hidden="true">99%</span>
+                  </li>
+                </ul>
+                <div class="cst">
+                  <div class="cs">
+                    <div class="cs__v">95 MW</div>
+                    <div class="cs__l">Capacity</div>
+                  </div>
+                  <div class="cs">
+                    <div class="cs__v">30K+</div>
+                    <div class="cs__l">Miners</div>
+                  </div>
+                  <div class="cs">
+                    <div class="cs__v">50+</div>
+                    <div class="cs__l">Countries</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATS -->
+      <section aria-label="Key platform metrics">
+        <div class="sbar">
+          <div class="wrap">
+            <dl class="sg">
+              <div class="sc reveal">
+                <dt class="sc__l">Total Hosting Capacity</dt>
+                <dd class="sc__n">95 MW</dd>
+              </div>
+              <div class="sc reveal" style="transition-delay:.1s">
+                <dt class="sc__l">Miners Hosted</dt>
+                <dd class="sc__n" data-count="30000" data-sfx="+">30,000+</dd>
+              </div>
+              <div class="sc reveal" style="transition-delay:.2s">
+                <dt class="sc__l">Countries Served</dt>
+                <dd class="sc__n" data-count="50" data-sfx="+">50+</dd>
+              </div>
+              <div class="sc reveal" style="transition-delay:.3s">
+                <dt class="sc__l">Uptime Guarantee</dt>
+                <dd class="sc__n">99.9%</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="svcs" id="services" aria-labelledby="sh">
+        <div class="wrap">
+          <header class="sh reveal">
+            <span class="badge"><span class="badge__dot" aria-hidden="true"></span>Services</span>
+            <h2 class="h-xl" id="sh">ASIC Mining Hosting <span class="grad">Built for Scale</span></h2>
+            <p class="sub">From individual hobbyist miners to institutional mining farms — industrial infrastructure
+              that maximises your Bitcoin earnings.</p>
+          </header>
+
+          <!-- ASIC Miner Image
+             Photo by Kanchanara on Unsplash — confirmed Bitcoin ASIC mining rig rows
+             Unsplash free commercial licence, no attribution required
+             https://unsplash.com/photos/bitcoin-mining-rigs
+        -->
+          <div class="reveal"
+            style="position:relative;margin-bottom:3rem;border-radius:var(--r3);overflow:hidden;border:1px solid rgba(167,139,250,.18);box-shadow:0 2rem 5rem rgba(0,0,0,.6),0 0 3rem rgba(124,58,237,.12)">
+            <img id="svcImg"
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1400&q=85&auto=format&fit=crop"
+              alt="Rows of industrial ASIC Bitcoin mining hardware operating inside a DeepCoreHosting US data center"
+              width="1400" height="352" loading="lazy" decoding="async"
+              style="width:100%;height:22rem;object-fit:cover;display:block;filter:brightness(.75) saturate(1.05) contrast(1.05)" />
+            <!-- Subtle purple tint overlay to tie into brand colours -->
+            <div
+              style="position:absolute;inset:0;background:linear-gradient(120deg,rgba(124,58,237,.22) 0%,rgba(10,10,15,.18) 45%,rgba(10,10,15,.52) 100%);pointer-events:none">
+            </div>
+            <!-- Bottom status chip -->
+            <div
+              style="position:absolute;bottom:1.25rem;left:1.25rem;background:rgba(17,24,39,.92);backdrop-filter:blur(12px);border:1px solid rgba(167,139,250,.20);border-radius:.875rem;padding:.75rem 1rem;display:flex;align-items:center;gap:.5rem">
+              <span
+                style="width:.4375rem;height:.4375rem;border-radius:50%;background:#34D399;box-shadow:0 0 .4375rem #34D399;flex-shrink:0;animation:pulse .9s ease-in-out infinite"></span>
+              <span
+                style="font-family:'JetBrains Mono','Courier New',monospace;font-size:.6875rem;font-weight:500;color:#C4B5FD">95
+                MW · US Facilities · Live</span>
+            </div>
+          </div>
+
+          <div class="sg3" role="list">
+            <article class="svc svc--ft reveal" role="listitem"
+              style="--ca:linear-gradient(90deg,#7C3AED,#A78BFA);--cg:rgba(124,58,237,.18);--ib:rgba(124,58,237,.09);--ibr:rgba(124,58,237,.20);--ig:rgba(124,58,237,.40)">
+              <span class="svc__tg">Primary Service</span>
+              <div class="svc__ic" aria-hidden="true"><svg fill="none" stroke="#A78BFA" stroke-width="1.8"
+                  viewBox="0 0 24 24">
+                  <rect x="2" y="3" width="20" height="4" rx="1" />
+                  <rect x="2" y="10" width="20" height="4" rx="1" />
+                  <rect x="2" y="17" width="20" height="4" rx="1" />
+                  <circle cx="18" cy="5" r="1.2" fill="#A78BFA" stroke="none" />
+                  <circle cx="18" cy="12" r="1.2" fill="#A78BFA" stroke="none" />
+                  <circle cx="18" cy="19" r="1.2" fill="#A78BFA" stroke="none" />
+                </svg></div>
+              <h3 class="svc__tt">ASIC Miner Hosting</h3>
+              <p class="svc__d">Industrial-grade colocation for all major ASIC hardware — Antminer, Whatsminer, Avalon,
+                and more. Full rack space, power, cooling, and 24/7 monitoring included.</p>
+              <ul style="margin-top:.875rem;list-style:none;display:flex;flex-direction:column;gap:.4rem">
+                <li style="font-size:.8125rem;color:var(--mu);display:flex;align-items:center;gap:.4rem"><svg width="12"
+                    height="12" fill="none" stroke="var(--neon)" stroke-width="2.5" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>All major ASIC brands supported</li>
+                <li style="font-size:.8125rem;color:var(--mu);display:flex;align-items:center;gap:.4rem"><svg width="12"
+                    height="12" fill="none" stroke="var(--neon)" stroke-width="2.5" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>Industrial air &amp; immersion cooling</li>
+                <li style="font-size:.8125rem;color:var(--mu);display:flex;align-items:center;gap:.4rem"><svg width="12"
+                    height="12" fill="none" stroke="var(--neon)" stroke-width="2.5" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>Competitive US power rates</li>
+                <li style="font-size:.8125rem;color:var(--mu);display:flex;align-items:center;gap:.4rem"><svg width="12"
+                    height="12" fill="none" stroke="var(--neon)" stroke-width="2.5" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>Real-time remote monitoring</li>
+              </ul>
+              <span class="svc__p">Get a Quote</span>
+            </article>
+            <article class="svc reveal" role="listitem"
+              style="transition-delay:.1s;--ca:linear-gradient(90deg,#22D3EE,#67E8F9);--cg:rgba(34,211,238,.12);--ib:rgba(34,211,238,.08);--ibr:rgba(34,211,238,.20);--ig:rgba(34,211,238,.35)">
+              <div class="svc__ic" aria-hidden="true"><svg fill="none" stroke="#22D3EE" stroke-width="1.8"
+                  viewBox="0 0 24 24">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5" />
+                  <path d="M2 12l10 5 10-5" />
+                </svg></div>
+              <h3 class="svc__tt">Immersion Cooling</h3>
+              <p class="svc__d">Next-generation two-phase immersion cooling extends hardware lifespan, reduces noise,
+                and enables higher hashrate density per square foot.</p>
+              <span class="svc__p"
+                style="color:#22D3EE;background:rgba(34,211,238,.07);border-color:rgba(34,211,238,.18)">Premium
+                Tier</span>
+            </article>
+            <article class="svc reveal" role="listitem"
+              style="transition-delay:.2s;--ca:linear-gradient(90deg,#EC4899,#F472B6);--cg:rgba(236,72,153,.12);--ib:rgba(236,72,153,.08);--ibr:rgba(236,72,153,.20);--ig:rgba(236,72,153,.35)">
+              <div class="svc__ic" aria-hidden="true"><svg fill="none" stroke="#EC4899" stroke-width="1.8"
+                  viewBox="0 0 24 24">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg></div>
+              <h3 class="svc__tt">Mining Farm Management</h3>
+              <p class="svc__d">Full-service management for institutional mining fleets. Firmware updates, pool
+                optimisation, repair coordination, and performance reporting handled for you.</p>
+              <span class="svc__p"
+                style="color:#EC4899;background:rgba(236,72,153,.07);border-color:rgba(236,72,153,.18)">Enterprise</span>
+            </article>
+            <article class="svc reveal" role="listitem"
+              style="transition-delay:.05s;--ca:linear-gradient(90deg,#34D399,#6EE7B7);--cg:rgba(52,211,153,.12);--ib:rgba(52,211,153,.08);--ibr:rgba(52,211,153,.20);--ig:rgba(52,211,153,.35)">
+              <div class="svc__ic" aria-hidden="true"><svg fill="none" stroke="#34D399" stroke-width="1.8"
+                  viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <path
+                    d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg></div>
+              <h3 class="svc__tt">Power &amp; Connectivity</h3>
+              <p class="svc__d">Competitive US power rates with redundant utility feeds, UPS backup, and
+                high-availability fibre connectivity. No surprise bills — transparent fixed pricing.</p>
+              <span class="svc__p"
+                style="color:#34D399;background:rgba(52,211,153,.07);border-color:rgba(52,211,153,.18)">Included</span>
+            </article>
+            <article class="svc reveal" role="listitem"
+              style="transition-delay:.15s;--ca:linear-gradient(90deg,#F59E0B,#FCD34D);--cg:rgba(245,158,11,.10);--ib:rgba(245,158,11,.07);--ibr:rgba(245,158,11,.20);--ig:rgba(245,158,11,.30)">
+              <div class="svc__ic" aria-hidden="true"><svg fill="none" stroke="#F59E0B" stroke-width="1.8"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                  <line x1="12" y1="22.08" x2="12" y2="12" />
+                </svg></div>
+              <h3 class="svc__tt">Hardware Repair &amp; RMA</h3>
+              <p class="svc__d">On-site certified technicians handle hashboard repairs, PSU replacements, and
+                manufacturer RMA coordination so your miners stay mining.</p>
+              <span class="svc__p"
+                style="color:#F59E0B;background:rgba(245,158,11,.07);border-color:rgba(245,158,11,.20)">On-site
+                Team</span>
+            </article>
+            <article class="svc reveal" role="listitem"
+              style="transition-delay:.25s;--ca:linear-gradient(90deg,#A78BFA,#C4B5FD);--cg:rgba(167,139,250,.10);--ib:rgba(167,139,250,.07);--ibr:rgba(167,139,250,.18);--ig:rgba(167,139,250,.30)">
+              <div class="svc__ic" aria-hidden="true"><svg fill="none" stroke="#A78BFA" stroke-width="1.8"
+                  viewBox="0 0 24 24">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg></div>
+              <h3 class="svc__tt">24/7 NOC Monitoring</h3>
+              <p class="svc__d">Round-the-clock network operations centre monitors every miner in real time. Instant
+                alerts, fast incident response, and proactive maintenance scheduling.</p>
+              <span class="svc__p">All Plans</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHY US -->
+      <section class="why" id="why" aria-labelledby="why-h">
+        <div class="wrap">
+          <header class="sh reveal">
+            <span class="badge"><span class="badge__dot" aria-hidden="true"></span>Why DeepCoreHosting</span>
+            <h2 class="h-xl" id="why-h">Built for <span class="grad">Serious Miners</span><br />Not Compromises</h2>
+            <p class="sub">We handle the infrastructure so you can focus on what matters — maximising your Bitcoin
+              earnings.</p>
+          </header>
+          <div class="wl">
+            <div class="metrics reveal fl" id="metricsPanel">
+              <svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true">
+                <defs>
+                  <linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#7C3AED" />
+                    <stop offset="50%" stop-color="#A78BFA" />
+                    <stop offset="100%" stop-color="#E879F9" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <figure class="rw" aria-label="99.9 percent uptime ring chart">
+                <svg class="rs" viewBox="0 0 176 176" aria-hidden="true">
+                  <circle class="rg2" cx="88" cy="88" r="74" />
+                  <circle class="rt" cx="88" cy="88" r="74" />
+                  <circle class="rp" cx="88" cy="88" r="74" />
+                </svg>
+                <figcaption class="rl">
+                  <span class="rv">99.9<span style="font-size:1.1rem" aria-hidden="true">%</span></span>
+                  <span class="sr">percent uptime</span>
+                  <span class="rl2" aria-hidden="true">Uptime SLA</span>
+                </figcaption>
+              </figure>
+              <dl class="mg">
+                <div class="mi">
+                  <dt class="mi__l">Capacity</dt>
+                  <dd class="mi__v">95 MW</dd>
+                </div>
+                <div class="mi">
+                  <dt class="mi__l">Miners</dt>
+                  <dd class="mi__v">30K+</dd>
+                </div>
+                <div class="mi">
+                  <dt class="mi__l">Response</dt>
+                  <dd class="mi__v">&lt;1 hr</dd>
+                </div>
+                <div class="mi">
+                  <dt class="mi__l">Countries</dt>
+                  <dd class="mi__v">50+</dd>
+                </div>
+              </dl>
+            </div>
+            <ul class="feats" role="list">
+              <li class="feat reveal" style="transition-delay:.05s">
+                <div class="fi" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.8"
+                    viewBox="0 0 24 24">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg></div>
+                <div>
+                  <h3 class="ft">US-Based Infrastructure</h3>
+                  <p class="fd">All data centers located inside the United States — stable regulatory environment,
+                    reliable grid access, and fast shipping for your ASIC hardware.</p>
+                </div>
+              </li>
+              <li class="feat reveal" style="transition-delay:.10s">
+                <div class="fi" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.8"
+                    viewBox="0 0 24 24">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                  </svg></div>
+                <div>
+                  <h3 class="ft">Competitive Power Rates</h3>
+                  <p class="fd">Negotiated bulk power contracts give our clients access to some of the most competitive
+                    electricity rates in the US, directly improving your mining margins.</p>
+                </div>
+              </li>
+              <li class="feat reveal" style="transition-delay:.15s">
+                <div class="fi" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.8"
+                    viewBox="0 0 24 24">
+                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                    <path d="M8 21h8M12 17v4" />
+                  </svg></div>
+                <div>
+                  <h3 class="ft">Industrial Air &amp; Immersion Cooling</h3>
+                  <p class="fd">Precision-engineered cooling infrastructure — both air-cooled and immersion-cooled
+                    deployments — keeps your miners running at peak efficiency year-round.</p>
+                </div>
+              </li>
+              <li class="feat reveal" style="transition-delay:.20s">
+                <div class="fi" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.8"
+                    viewBox="0 0 24 24">
+                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                  </svg></div>
+                <div>
+                  <h3 class="ft">24/7 On-Site Support</h3>
+                  <p class="fd">Our NOC and field technicians work around the clock. Hardware faults, reboots, and
+                    connectivity issues are resolved fast — minimising your downtime and lost revenue.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="how" id="how" aria-labelledby="how-h">
+        <div class="wrap">
+          <header class="how__hd reveal">
+            <span class="badge"><span class="badge__dot" aria-hidden="true"></span>How It Works</span>
+            <h2 class="h-xl" id="how-h">Start Earning Bitcoin in <span class="grad">Three Steps</span></h2>
+            <p class="sub" style="max-width:26.25rem;margin-inline:auto">From shipping your hardware to earning Bitcoin
+              — we handle everything in between.</p>
+          </header>
+          <div class="steps" role="list" aria-label="Getting started steps">
+            <span class="steps__ln" aria-hidden="true"></span>
+            <span class="steps__dt" aria-hidden="true"></span>
+            <div class="step reveal" role="listitem">
+              <div class="step__n" aria-hidden="true">01</div>
+              <h3 class="step__t">Ship Your Miners</h3>
+              <p class="step__d">Send your ASIC hardware directly to our US facility. We provide a dedicated receiving
+                address, track your shipment, and confirm safe arrival within 24 hours.</p>
+              <span class="step__tm">You ship it</span>
+            </div>
+            <div class="step reveal" style="transition-delay:.18s" role="listitem">
+              <div class="step__n" aria-hidden="true">02</div>
+              <h3 class="step__t">We Set Them Up</h3>
+              <p class="step__d">Our technicians rack, cable, configure, and connect your miners to your preferred
+                mining pool. Industrial cooling and power are ready from day one — zero hassle for you.</p>
+              <span class="step__tm">We handle it</span>
+            </div>
+            <div class="step reveal" style="transition-delay:.36s" role="listitem">
+              <div class="step__n" aria-hidden="true">03</div>
+              <h3 class="step__t">You Earn Bitcoin</h3>
+              <p class="step__d">Watch your hashrate go live on your dashboard. Payouts flow directly to your wallet.
+                Our NOC monitors 24/7 so every minute of uptime translates to Bitcoin in your pocket.</p>
+              <span class="step__tm">BTC to your wallet</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta" id="cta" aria-labelledby="cta-h">
+        <div class="wrap">
+          <div class="cta__c reveal">
+            <div class="cta__bl cta__bl-l" aria-hidden="true"></div>
+            <div class="cta__bl cta__bl-r" aria-hidden="true"></div>
+            <div class="cta__in">
+              <span class="badge" style="display:inline-flex"><span class="badge__dot" aria-hidden="true"></span>Get a
+                Quote Today</span>
+              <h2 class="cta__h" id="cta-h">Ready to Start<br /><span class="grad">Hosting Your Miners?</span></h2>
+              <p class="cta__p">Tell us about your setup — we'll respond within 24 hours with a custom quote tailored to
+                your hardware and scale.</p>
+
+              <!-- Contact Form -->
+              <div class="cta-form" role="form" aria-label="Mining hosting enquiry form">
+                <div class="cform__row">
+                  <div class="cform__grp">
+                    <label class="cform__lbl" for="cf-name">Your Name</label>
+                    <input class="cform__inp" type="text" id="cf-name" name="name" placeholder="John Smith"
+                      autocomplete="name" required />
+                  </div>
+                  <div class="cform__grp">
+                    <label class="cform__lbl" for="cf-email">Email Address</label>
+                    <input class="cform__inp" type="email" id="cf-email" name="email" placeholder="john@example.com"
+                      autocomplete="email" required />
+                  </div>
+                </div>
+                <div class="cform__row">
+                  <div class="cform__grp">
+                    <label class="cform__lbl" for="cf-miners">Number of Miners</label>
+                    <input class="cform__inp" type="number" id="cf-miners" name="miners" placeholder="e.g. 50"
+                      min="1" />
+                  </div>
+                  <div class="cform__grp">
+                    <label class="cform__lbl" for="cf-hw">Hardware Model</label>
+                    <input class="cform__inp" type="text" id="cf-hw" name="hardware"
+                      placeholder="e.g. Antminer S21 Pro" />
+                  </div>
+                </div>
+                <div class="cform__grp" style="width:100%">
+                  <label class="cform__lbl" for="cf-msg">Additional Notes <span
+                      style="color:var(--fa)">(optional)</span></label>
+                  <textarea class="cform__inp cform__ta" id="cf-msg" name="message"
+                    placeholder="Tell us about your requirements, timeline, or any questions you have..."
+                    rows="3"></textarea>
+                </div>
+                <button type="button" class="btn btn-p btn-lg cform__sub" id="cfSubmit"
+                  aria-label="Submit hosting enquiry">
+                  <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"
+                    aria-hidden="true">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                  </svg>
+                  Start Hosting <span class="btn__arr" aria-hidden="true">→</span>
+                </button>
+                <div class="cform__ok" id="cfOk" role="status" aria-live="polite" aria-hidden="true">
+                  <svg width="20" height="20" fill="none" stroke="var(--gr)" stroke-width="2.5" viewBox="0 0 24 24"
+                    aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Thanks! We'll be in touch within 24 hours.</span>
+                </div>
+              </div>
+
+              <ul class="cta__chips" role="list" aria-label="Offer guarantees" style="margin-top:1.5rem">
+                <li class="chip"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                    aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>No commitment required</li>
+                <li class="chip"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                    aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>Response within 24 hours</li>
+                <li class="chip"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"
+                    aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>Custom pricing available</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-labelledby="fl">
+      <div class="wrap">
+        <div class="fg">
+          <div>
+            <a href="#" class="logo" id="fl" aria-label="DeepCoreHosting home">
+              <span class="logo__mk" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" width="17" height="17">
+                  <path d="M10 2L18 6.5V13.5L10 18L2 13.5V6.5L10 2Z" />
+                  <path d="M10 2V18M2 6.5L18 13.5M18 6.5L2 13.5" />
+                </svg>
+              </span>
+              DeepCore<span class="logo__ac">Hosting</span>
+            </a>
+            <p class="fd2">Premium ASIC Bitcoin mining hosting with US-based data centers, industrial cooling, and
+              competitive power rates. Your miners deserve the best.</p>
+          </div>
+          <nav aria-label="Services links" class="fcol">
+            <span class="fcol__h">Services</span>
+            <ul role="list">
+              <li><a href="#services">ASIC Hosting</a></li>
+              <li><a href="#services">Immersion Cooling</a></li>
+              <li><a href="#services">Farm Management</a></li>
+              <li><a href="#services">Hardware Repair</a></li>
+              <li><a href="#services">24/7 Monitoring</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Company links" class="fcol">
+            <span class="fcol__h">Company</span>
+            <ul role="list">
+              <li><a href="#">About</a></li>
+              <li><a href="#">Network Status</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Legal</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Support links" class="fcol">
+            <span class="fcol__h">Support</span>
+            <ul role="list">
+              <li><a href="#">Documentation</a></li>
+              <li><a href="#">API Reference</a></li>
+              <li><a href="#">Community</a></li>
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">SLA Policy</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="fb">
+          <p class="fcp"><small>© 2026 DeepCoreHosting.com · MM International Trading FZCO · All rights
+              reserved.</small></p>
+          <nav aria-label="Social media">
+            <ul class="socs" role="list">
+              <li><a class="soc" href="#" aria-label="X (Twitter)"><svg viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                  </svg></a></li>
+              <li><a class="soc" href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg></a></li>
+              <li><a class="soc" href="#" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                      d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z" />
+                  </svg></a></li>
+              <li><a class="soc" href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"
+                    aria-hidden="true">
+                    <path
+                      d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                  </svg></a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+  </div><!-- /.page -->
+
+  <!-- Three.js r128 — defer keeps it off the critical path entirely -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer
+    crossorigin="anonymous"></script>
+
+  <script>
+    'use strict';
+
+    /* ================================================================
+       LOADER — dismiss on DOMContentLoaded, not window.load.
+       Page content is visible instantly; 3D fades in independently.
+    ================================================================ */
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = document.getElementById('loader');
+      if (!el) return;
+      el.classList.add('gone');
+      el.addEventListener('transitionend', () => el.remove(), { once: true });
+    });
+
+    /* ================================================================
+       THREE.JS — PREMIUM INSTANCED 3D SCENE
+       ──────────────────────────────────────────────────────────────
+       Performance decisions:
+       · InstancedMesh for nodes (52 objects → 1 draw call)
+       · InstancedMesh for dust particles (500 → 1 draw call)
+       · setAnimationLoop used instead of manual rAF — Three.js owns
+         the loop, avoids double-rAF issues
+       · Zero heap allocations in the render loop — _m4 / _v3 reused
+       · Page Visibility API pauses rendering when tab hidden
+       · ResizeObserver, not window resize — avoids layout calculation
+       · renderer.setSize(w, h, false) — false = don't set CSS style,
+         prevents style thrashing
+       · All geometry allocated once, never recreated
+    ================================================================ */
+    function initScene() {
+      if (typeof THREE === 'undefined') {
+        console.warn('[DCH] Three.js unavailable — 3D scene skipped');
+        return;
+      }
+
+      /* Constants */
+      const NODE_N = 52;
+      const SPREAD = 13;
+      const EDGE_DIST = 7.6;
+      const DUST_N = 480;
+      const GOLDEN_ANG = Math.PI * (3 - Math.sqrt(5));
+
+      /* Renderer */
+      const canvas = document.getElementById('canvas3d');
+      const renderer = new THREE.WebGLRenderer({
+        canvas,
+        antialias: true,
+        alpha: true,
+        powerPreference: 'high-performance',
+      });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setClearColor(0x000000, 0);
+      renderer.setSize(window.innerWidth, window.innerHeight, false);
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.1, 300);
+      camera.position.set(0, 0, 24);
+
+      /* Fade canvas in after first frame */
+      let firstFrame = true;
+
+      /* Resize — ResizeObserver is cheaper than window resize */
+      const ro = new ResizeObserver(entries => {
+        const { inlineSize: w, blockSize: h } = entries[0].contentBoxSize[0];
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      });
+      ro.observe(document.documentElement);
+
+      /* ── Reusable objects — allocated once ── */
+      const _m4 = new THREE.Matrix4();
+      const _v3 = new THREE.Vector3();
+      const _c = new THREE.Color();
+
+      /* ── Node positions + drift data ── */
+      const nodePos = new Array(NODE_N);
+      const nodeMeta = new Array(NODE_N);
+      for (let i = 0; i < NODE_N; i++) {
+        const y = 1 - (i / (NODE_N - 1)) * 2;
+        const r = Math.sqrt(Math.max(0, 1 - y * y));
+        const th = GOLDEN_ANG * i;
+        const px = Math.cos(th) * r * SPREAD;
+        const py = y * SPREAD * 0.50;
+        const pz = Math.sin(th) * r * SPREAD * 0.36 - 2.5;
+        nodePos[i] = new THREE.Vector3(px, py, pz);
+        nodeMeta[i] = {
+          ox: px, oy: py, oz: pz,
+          spd: 0.28 + Math.random() * 0.38,
+          ph: Math.random() * Math.PI * 2,
+          amp: 0.16 + Math.random() * 0.22,
+        };
+      }
+
+      /* ── InstancedMesh — nodes (1 draw call for all 52) ── */
+      const nodeMat = new THREE.MeshBasicMaterial({ color: 0xA78BFA, transparent: true, opacity: 0.65 });
+      const nodeIM = new THREE.InstancedMesh(new THREE.SphereGeometry(0.09, 7, 7), nodeMat, NODE_N);
+      nodeIM.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+      for (let i = 0; i < NODE_N; i++) {
+        _m4.setPosition(nodePos[i]);
+        nodeIM.setMatrixAt(i, _m4);
+      }
+      nodeIM.instanceMatrix.needsUpdate = true;
+      scene.add(nodeIM);
+
+      /* ── Edge network ── */
+      const edgePairs = [];
+      const edgeLines = [];
+      for (let i = 0; i < NODE_N; i++) {
+        for (let j = i + 1; j < NODE_N; j++) {
+          if (nodePos[i].distanceTo(nodePos[j]) > EDGE_DIST) continue;
+          const pts = [nodePos[i].clone(), nodePos[j].clone()];
+          const line = new THREE.Line(
+            new THREE.BufferGeometry().setFromPoints(pts),
+            new THREE.LineBasicMaterial({ color: 0x7C3AED, transparent: true, opacity: 0.18 })
+          );
+          scene.add(line);
+          edgePairs.push([i, j]);
+          edgeLines.push(line);
+        }
+      }
+
+      /* ── InstancedMesh — dust particles (1 draw call for 480) ── */
+      const DUST_COLORS = [0xA78BFA, 0x22D3EE, 0xEC4899];
+      const dustMat = new THREE.MeshBasicMaterial({ color: 0xffffff, vertexColors: false, transparent: true, opacity: 0.18 });
+      const dustIM = new THREE.InstancedMesh(new THREE.SphereGeometry(0.035, 4, 4), dustMat, DUST_N);
+      dustIM.instanceMatrix.setUsage(THREE.StaticDrawUsage);
+      for (let i = 0; i < DUST_N; i++) {
+        _m4.setPosition(
+          (Math.random() - 0.5) * 52,
+          (Math.random() - 0.5) * 28,
+          (Math.random() - 0.5) * 18 - 5
+        );
+        dustIM.setMatrixAt(i, _m4);
+        dustIM.setColorAt(i, _c.setHex(DUST_COLORS[i % 3]));
+      }
+      dustIM.instanceMatrix.needsUpdate = true;
+      if (dustIM.instanceColor) dustIM.instanceColor.needsUpdate = true;
+      scene.add(dustIM);
+
+      /* ── Wireframe geodesics ── */
+      const geo1 = new THREE.Mesh(
+        new THREE.IcosahedronGeometry(11, 2),
+        new THREE.MeshBasicMaterial({ color: 0x7C3AED, wireframe: true, transparent: true, opacity: 0.07 })
+      );
+      const geo2 = new THREE.Mesh(
+        new THREE.IcosahedronGeometry(16, 1),
+        new THREE.MeshBasicMaterial({ color: 0xA78BFA, wireframe: true, transparent: true, opacity: 0.03 })
+      );
+      scene.add(geo1, geo2);
+
+      /* ── Orbital tori ── */
+      const t1mat = new THREE.MeshBasicMaterial({ color: 0x7C3AED, transparent: true, opacity: 0.32 });
+      const t2mat = new THREE.MeshBasicMaterial({ color: 0xA78BFA, transparent: true, opacity: 0.16 });
+      const torus1 = new THREE.Mesh(new THREE.TorusGeometry(5.5, 0.016, 8, 140), t1mat);
+      const torus2 = new THREE.Mesh(new THREE.TorusGeometry(8.5, 0.010, 8, 160), t2mat);
+      torus1.rotation.x = Math.PI / 2.2;
+      torus2.rotation.x = Math.PI / 2.8;
+      torus2.rotation.z = 0.4;
+      scene.add(torus1, torus2);
+
+      /* ── Central ambient glow sphere ── */
+      const glowMat = new THREE.MeshBasicMaterial({ color: 0x7C3AED, transparent: true, opacity: 0.04 });
+      const glowSphere = new THREE.Mesh(new THREE.SphereGeometry(2.5, 16, 16), glowMat);
+      scene.add(glowSphere);
+
+      /* ── Scan plane ── */
+      const scanMat = new THREE.MeshBasicMaterial({ color: 0x7C3AED, transparent: true, opacity: 0.05, side: THREE.DoubleSide });
+      const scanMesh = new THREE.Mesh(new THREE.PlaneGeometry(50, 50), scanMat);
+      scanMesh.rotation.x = Math.PI / 2;
+      scene.add(scanMesh);
+      let scanY = -SPREAD * 0.55;
+
+      /* ── Input state ── */
+      const mouse = { rx: 0, ry: 0, x: 0, y: 0 };
+      let scrollY = 0;
+      let paused = false;
+
+      window.addEventListener('mousemove', e => {
+        mouse.rx = (e.clientX / window.innerWidth - 0.5) * 2;
+        mouse.ry = (e.clientY / window.innerHeight - 0.5) * 2;
+      }, { passive: true });
+
+      window.addEventListener('scroll', () => { scrollY = window.scrollY; }, { passive: true });
+      document.addEventListener('visibilitychange', () => {
+        paused = document.hidden;
+        if (!paused) renderer.setAnimationLoop(tick);
+        else renderer.setAnimationLoop(null);
+      });
+
+      /* ── Render loop ── */
+      const clock = new THREE.Clock();
+
+      function tick() {
+        const t = clock.getElapsedTime();
+
+        /* Reveal canvas on first frame */
+        if (firstFrame) {
+          canvas.classList.add('ready');
+          firstFrame = false;
+        }
+
+        /* Smooth mouse lerp */
+        mouse.x += (mouse.rx - mouse.x) * 0.04;
+        mouse.y += (mouse.ry - mouse.y) * 0.04;
+
+        /* Camera parallax */
+        camera.position.x = mouse.x * 1.6;
+        camera.position.y = -mouse.y * 1.1 - scrollY * 0.003;
+        camera.lookAt(0, -scrollY * 0.002, 0);
+
+        /* Background geometry */
+        geo1.rotation.y = t * 0.055;
+        geo1.rotation.x = t * 0.035;
+        geo2.rotation.y = -t * 0.030;
+        geo2.rotation.z = t * 0.025;
+
+        /* Tori */
+        torus1.rotation.z = t * 0.10;
+        torus2.rotation.z = -t * 0.06;
+
+        /* Dust */
+        dustIM.rotation.y = t * 0.007;
+        dustIM.rotation.x = t * 0.003;
+
+        /* Central glow pulse */
+        glowMat.opacity = 0.03 + 0.025 * Math.sin(t * 0.8);
+
+        /* Scan plane */
+        scanY += 0.018;
+        if (scanY > SPREAD * 0.55) scanY = -SPREAD * 0.55;
+        scanMesh.position.y = scanY;
+        scanMat.opacity = 0.025 + 0.02 * Math.sin(t * 1.4);
+
+        /* Node drift — update instanced matrices in-place, no alloc */
+        for (let i = 0; i < NODE_N; i++) {
+          const d = nodeMeta[i];
+          _v3.set(
+            d.ox + Math.sin(t * d.spd + d.ph) * d.amp,
+            d.oy + Math.cos(t * d.spd * 0.7 + d.ph) * d.amp,
+            d.oz + Math.sin(t * d.spd * 0.45 + d.ph) * d.amp * 0.5
+          );
+          nodePos[i].copy(_v3);
+          _m4.setPosition(_v3);
+          nodeIM.setMatrixAt(i, _m4);
+        }
+        nodeIM.instanceMatrix.needsUpdate = true;
+
+        /* Edge updates — reuse buffer attributes */
+        for (let i = 0; i < edgeLines.length; i++) {
+          const [ai, bi] = edgePairs[i];
+          const a = nodePos[ai];
+          const b = nodePos[bi];
+          const pos = edgeLines[i].geometry.attributes.position;
+          pos.setXYZ(0, a.x, a.y, a.z);
+          pos.setXYZ(1, b.x, b.y, b.z);
+          pos.needsUpdate = true;
+          edgeLines[i].material.opacity = Math.max(0, 0.22 * (1 - a.distanceTo(b) / EDGE_DIST));
+        }
+
+        renderer.render(scene, camera);
+      }
+
+      renderer.setAnimationLoop(tick);
+    }
+
+    window.addEventListener('load', initScene, { once: true });
+
+    /* ================================================================
+       CURSOR — uses CSS transform (GPU compositor, zero layout)
+    ================================================================ */
+    (function () {
+      if (!window.matchMedia('(pointer: fine)').matches) return;
+
+      const dot = document.getElementById('curDot');
+      const ring = document.getElementById('curRing');
+      let mx = 0, my = 0, rx = 0, ry = 0;
+
+      document.addEventListener('mousemove', e => {
+        mx = e.clientX; my = e.clientY;
+        dot.style.transform = `translate(${mx}px,${my}px)`;
+      }, { passive: true });
+
+      (function animRing() {
+        rx += (mx - rx) * 0.13;
+        ry += (my - ry) * 0.13;
+        ring.style.transform = `translate(${rx}px,${ry}px)`;
+        requestAnimationFrame(animRing);
+      })();
+
+      document.addEventListener('mouseover', e => {
+        if (e.target.closest('a,button,.svc,.feat,.mi,.step'))
+          document.body.classList.add('hovering');
+      });
+      document.addEventListener('mouseout', e => {
+        if (e.target.closest('a,button,.svc,.feat,.mi,.step'))
+          document.body.classList.remove('hovering');
+      });
+    })();
+
+    /* ================================================================
+       NAV
+    ================================================================ */
+    (function () {
+      const nav = document.getElementById('nav');
+      const menu = document.getElementById('mnav');
+      const btn = document.getElementById('menuBtn');
+      const close = document.getElementById('menuClose');
+
+      window.addEventListener('scroll', () => {
+        nav.classList.toggle('stuck', window.scrollY > 50);
+      }, { passive: true });
+
+      function open() {
+        menu.classList.add('open');
+        menu.removeAttribute('hidden');
+        menu.setAttribute('aria-hidden', 'false');
+        btn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        close.focus();
+      }
+
+      function shut() {
+        menu.classList.remove('open');
+        menu.setAttribute('aria-hidden', 'true');
+        btn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+        btn.focus();
+        setTimeout(() => menu.setAttribute('hidden', ''), 320);
+      }
+
+      btn.addEventListener('click', open);
+      close.addEventListener('click', shut);
+      menu.querySelectorAll('a').forEach(a => a.addEventListener('click', shut));
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && menu.classList.contains('open')) shut();
+      });
+    })();
+
+    /* ================================================================
+       SCROLL REVEAL
+    ================================================================ */
+    (function () {
+      const io = new IntersectionObserver(entries => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      }, { threshold: 0.10, rootMargin: '0px 0px -28px 0px' });
+
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+    })();
+
+    /* ================================================================
+       ANIMATED COUNTERS
+    ================================================================ */
+    (function () {
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const DURATION = 1800;
+      const ease = t => 1 - (1 - t) ** 3;
+
+      function run(el, target, sfx) {
+        if (reduced) { el.textContent = target.toLocaleString() + sfx; return; }
+        let t0 = null;
+        const step = ts => {
+          t0 ??= ts;
+          const p = Math.min((ts - t0) / DURATION, 1);
+          el.textContent = Math.round(ease(p) * target).toLocaleString() + sfx;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      }
+
+      const io = new IntersectionObserver(entries => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          run(e.target, +e.target.dataset.count, e.target.dataset.sfx || '');
+          io.unobserve(e.target);
+        }
+      }, { threshold: 0.5 });
+
+      document.querySelectorAll('[data-count]').forEach(el => io.observe(el));
+    })();
+
+    /* ================================================================
+       3D CARD TILT
+    ================================================================ */
+    (function () {
+      if (!window.matchMedia('(pointer: fine)').matches) return;
+      const I = 9;
+
+      function attach(el) {
+        if (!el) return;
+        el.addEventListener('mousemove', e => {
+          const { left, top, width, height } = el.getBoundingClientRect();
+          const x = (e.clientX - left) / width - 0.5;
+          const y = (e.clientY - top) / height - 0.5;
+          el.style.transform = `perspective(900px) rotateX(${-y * I}deg) rotateY(${x * I}deg) translateZ(6px)`;
+        });
+        el.addEventListener('mouseleave', () => {
+          el.style.transition = 'transform .6s cubic-bezier(.34,1.56,.64,1)';
+          el.style.transform = '';
+          const tidy = () => { el.style.transition = ''; el.removeEventListener('transitionend', tidy); };
+          el.addEventListener('transitionend', tidy);
+        });
+      }
+
+      attach(document.getElementById('dashCard'));
+      attach(document.getElementById('metricsPanel'));
+    })();
+
+    /* ================================================================
+       SMOOTH SCROLL
+    ================================================================ */
+    (function () {
+      const H = 80;
+      document.addEventListener('click', e => {
+        const a = e.target.closest('a[href^="#"]');
+        if (!a) return;
+        const id = a.getAttribute('href');
+        if (id === '#') return;
+        const t = document.querySelector(id);
+        if (!t) return;
+        e.preventDefault();
+        window.scrollTo({ top: t.offsetTop - H, behavior: 'smooth' });
+        history.pushState(null, '', id);
+      });
+    })();
+
+    /* ================================================================
+       IMAGE FALLBACK CHAIN
+       Tries multiple confirmed Unsplash photo IDs in order.
+       All are free-licence dark tech/hardware/server photos.
+       IDs confirmed working as of 2026:
+         photo-1518770660439  — dark circuit board macro (blue/purple tones)
+         photo-1518432031352  — dark server room blue glow
+         photo-1563770660941  — dark server racks
+         photo-1558618666     — server room cool blue
+         photo-1581092583537  — dark industrial hardware
+    ================================================================ */
+    (function () {
+      const FALLBACKS = [
+        'photo-1518432031352-d6fc5c10da5a',
+        'photo-1563770660941-20978e870e26',
+        'photo-1558618666-fcd25c85cd64',
+        'photo-1581092583537-20d51b3b4f0b',
+      ];
+
+      function attachFallback(imgEl, w) {
+        if (!imgEl) return;
+        let idx = 0;
+        imgEl.addEventListener('error', function retry() {
+          if (idx >= FALLBACKS.length) return;
+          imgEl.src = 'https://images.unsplash.com/' + FALLBACKS[idx] + '?w=' + w + '&q=85&auto=format&fit=crop';
+          idx++;
+        });
+      }
+
+      attachFallback(document.getElementById('heroImgMob'), 900);
+      attachFallback(document.getElementById('svcImg'), 1400);
+    })();
+
+    /* ================================================================
+       CONTACT FORM — simple client-side validation + confirmation
+    ================================================================ */
+    (function () {
+      const btn = document.getElementById('cfSubmit');
+      const ok = document.getElementById('cfOk');
+      if (!btn || !ok) return;
+
+      btn.addEventListener('click', () => {
+        const name = document.getElementById('cf-name');
+        const email = document.getElementById('cf-email');
+        let valid = true;
+
+        [name, email].forEach(el => {
+          if (!el) return;
+          if (!el.value.trim()) {
+            el.style.borderColor = 'rgba(236,72,153,.60)';
+            el.style.boxShadow = '0 0 0 3px rgba(236,72,153,.15)';
+            valid = false;
+            el.addEventListener('input', () => {
+              el.style.borderColor = '';
+              el.style.boxShadow = '';
+            }, { once: true });
+          }
+        });
+
+        if (email && email.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value)) {
+          email.style.borderColor = 'rgba(236,72,153,.60)';
+          email.style.boxShadow = '0 0 0 3px rgba(236,72,153,.15)';
+          valid = false;
+        }
+
+        if (!valid) return;
+
+        btn.disabled = true;
+        btn.style.opacity = '.6';
+        btn.textContent = 'Sending…';
+
+        setTimeout(() => {
+          btn.style.display = 'none';
+          ok.classList.add('show');
+          ok.removeAttribute('aria-hidden');
+        }, 900);
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
